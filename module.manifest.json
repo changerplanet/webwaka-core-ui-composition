@@ -1,0 +1,14 @@
+{
+  "moduleId": "webwaka-core-ui-composition",
+  "name": "WebWaka Core Ui Composition",
+  "version": "0.1.0",
+  "class": "core",
+  "description": "Declarative UI composition and rendering",
+  "capabilities": [],
+  "dependencies": [],
+  "metadata": {
+    "author": "ChangerPlanet",
+    "license": "Proprietary",
+    "repository": "https://github.com/changerplanet/webwaka-core-ui-composition"
+  }
+}
